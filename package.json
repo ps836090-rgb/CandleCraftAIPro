@@ -1,0 +1,14 @@
+
+{
+  "name": "candlecraft-ai-pro",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "cors": "^2.8.5",
+    "express-rate-limit": "^7.5.0"
+  }
+}
